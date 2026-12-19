@@ -4,26 +4,28 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-2%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-0-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-2-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-3%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-0-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-3-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **JAVA**: 2 solutions
+- **JAVA**: 3 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-19 | [Q0.56 - Sum of Factorials from 1 to N](./Problems/Level-1/General/Q0.56-sum-of-factorials-from-1-to-n) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.56-sum-of-factorials-from-1-to-n) |
 | 2026-12-19 | [Q0.49 - Find Cartesian Quadrant of Point](./Problems/Level-1/General/Q0.49-find-cartesian-quadrant-of-point) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.49-find-cartesian-quadrant-of-point) |
 | 2026-12-19 | [Q0.43 - Student Pass or Fail Status](./Problems/Level-1/General/Q0.43-student-pass-or-fail-status) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.43-student-pass-or-fail-status) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (2 Problems)</b></summary>
+<summary><b>Level 1 (3 Problems)</b></summary>
 
 - [Q0.43 — Student Pass or Fail Status](./Problems/Level-1/General/Q0.43-student-pass-or-fail-status) `Easy` · java
 - [Q0.49 — Find Cartesian Quadrant of Point](./Problems/Level-1/General/Q0.49-find-cartesian-quadrant-of-point) `Easy` · java
+- [Q0.56 — Sum of Factorials from 1 to N](./Problems/Level-1/General/Q0.56-sum-of-factorials-from-1-to-n) `Easy` · java
 
 </details>
 
